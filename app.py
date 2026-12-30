@@ -1,9 +1,9 @@
 import streamlit as st
-st.set_page_config(page_title="Cek Kondisi Toko", page_icon="📊")
 
-st.title("Cek Kondisi Toko")
-st.write("Upload laporan Shopee untuk melihat kondisi tokomu.")
+st.set_page_config(page_title="SinyalToko", page_icon="📊")
+st.title("SinyalToko")
+st.write("Data tokomu jadi sinyal: kapan gas, kapan rem.")
 
-file = st.file_uploader("Tinjauan Penjualan", type=["xlsx"])
+file = st.file_uploader("Laporan toko", type=["xlsx", "csv"])
 if file is not None:
     st.success(f"File diterima: {file.name}")
